@@ -77,3 +77,7 @@ npm run test:e2e
 
 - **Vercel**：导入仓库，以仓库根目录作为项目目录，构建环境选择 Node.js 24.x。`vercel.json` 配置了 Vite、`npm ci`、`npm run build` 和输出目录 `dist`。[Vercel 静态配置](https://vercel.com/docs/project-configuration/vercel-json)
 - **GitHub Pages**：将工作流放在仓库默认分支，在仓库的 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。随后在 **Actions → Publish MemoFlow to GitHub Pages → Run workflow** 手动启动。工作流完成类型检查、单元测试、构建和浏览器测试后发布 `dist/`。[GitHub Pages 发布来源](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [自定义 Pages 工作流](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+
+## 许可证
+
+MemoFlow 以 MIT License 发布。版权声明与许可全文见仓库根目录的 [LICENSE](LICENSE)。
